@@ -31,4 +31,3 @@ Welcome to the ChestLockLite documentation wiki. This wiki contains detailed gui
 
 - [Main README](../README.md)
 - [LuckPerms Setup Guide](../LUCKPERMS_GUIDE.md)
-
