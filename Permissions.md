@@ -221,6 +221,6 @@ If using EssentialsX `/lock` command, ChestLockLite will work alongside it witho
 
 ## See Also
 
-- [LuckPerms Setup Guide](../LUCKPERMS_GUIDE.md)
-- [Admin Commands](Admin-Commands.md)
+- [LuckPerms Setup Guide](https://github.com/eldor47/ChestLockLite/blob/main/LUCKPERMS_GUIDE.md)
+- [Admin Commands](Admin-Commands)
 

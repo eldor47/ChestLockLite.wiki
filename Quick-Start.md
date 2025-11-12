@@ -63,6 +63,6 @@ Share access with friends without sharing passwords:
 
 ## Next Steps
 
-- Learn about [Password Protection](Password-Protection.md)
-- Explore [Trusted Players](Trusted-Players.md)
-- Check the [GUI Guide](GUI-Guide.md) for more features
+- Learn about [Password Protection](Password-Protection)
+- Explore [Trusted Players](Trusted-Players)
+- Check the [GUI Guide](GUI-Guide) for more features

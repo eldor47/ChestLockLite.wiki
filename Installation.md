@@ -45,9 +45,9 @@ To verify the plugin is installed correctly:
 
 ## Next Steps
 
-- See the [Quick Start Guide](Quick-Start.md) to begin using the plugin
-- Review the [Configuration Reference](Configuration.md) to customize settings
-- Check [Permissions](Permissions.md) to set up player permissions
+- See the [Quick Start Guide](Quick-Start) to begin using the plugin
+- Review the [Configuration Reference](Configuration) to customize settings
+- Check [Permissions](Permissions) to set up player permissions
 
 ## Troubleshooting
 
@@ -56,5 +56,5 @@ If you encounter issues:
 - Ensure Java 21+ is installed (`java -version`)
 - Verify Spigot/Paper version compatibility
 - Check server logs in `logs/latest.log`
-- See [Troubleshooting Guide](Troubleshooting.md)
+- See [Troubleshooting Guide](Troubleshooting)
 

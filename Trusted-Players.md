@@ -132,5 +132,5 @@ Set to -1 for unlimited (not recommended for performance).
 - Check access control priority (passwords may still be required if configured)
 - Ensure the chest is still locked
 
-See also: [Troubleshooting Guide](Troubleshooting.md)
+See also: [Troubleshooting Guide](Troubleshooting)
 

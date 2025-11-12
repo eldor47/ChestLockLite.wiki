@@ -203,5 +203,5 @@ For API questions or feature requests:
 ## See Also
 
 - Main plugin source code
-- [Database Management](Database.md)
+- [Database Management](Database)
 

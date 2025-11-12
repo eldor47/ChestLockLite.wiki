@@ -314,7 +314,7 @@ Enable debug mode in config (if available) for more detailed logging.
 
 ## See Also
 
-- [Configuration Reference](Configuration.md)
-- [Database Management](Database.md)
-- [Permissions Guide](Permissions.md)
+- [Configuration Reference](Configuration)
+- [Database Management](Database)
+- [Permissions Guide](Permissions)
 

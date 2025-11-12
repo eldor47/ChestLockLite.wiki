@@ -266,6 +266,6 @@ Database can be accessed by:
 
 ## See Also
 
-- [Configuration Reference](Configuration.md)
-- [Troubleshooting Guide](Troubleshooting.md)
+- [Configuration Reference](Configuration)
+- [Troubleshooting Guide](Troubleshooting)
 

@@ -101,7 +101,7 @@ To prevent spam attempts, there's a cooldown between password tries:
 
 - Use strong passwords (mix of letters and numbers)
 - Share passwords securely with trusted players
-- Consider using [Trusted Players](Trusted-Players.md) for regular access instead
+- Consider using [Trusted Players](Trusted-Players) for regular access instead
 - Passwords are case-sensitive
 - Password length must be between 4-32 characters by default
 
@@ -118,5 +118,5 @@ To prevent spam attempts, there's a cooldown between password tries:
 - If you're the owner, use `/cl removepassword` then set a new one
 - Passwords cannot be recovered
 
-See also: [Troubleshooting Guide](Troubleshooting.md)
+See also: [Troubleshooting Guide](Troubleshooting)
 

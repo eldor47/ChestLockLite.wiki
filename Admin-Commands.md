@@ -214,5 +214,5 @@ All commands support these aliases:
 - Make sure you're in the correct world
 - Check console for error messages
 
-See also: [Permissions Guide](Permissions.md)
+See also: [Permissions Guide](Permissions)
 

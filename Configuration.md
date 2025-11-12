@@ -101,7 +101,7 @@ If you delete or corrupt your `config.yml`, stop the server and delete the file.
 
 ## Advanced Configuration
 
-For database optimization, see [Database Management](Database.md).
+For database optimization, see [Database Management](Database).
 
-For permission configuration, see [Permissions Guide](Permissions.md).
+For permission configuration, see [Permissions Guide](Permissions).
 

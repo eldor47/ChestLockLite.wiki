@@ -112,6 +112,6 @@ database:
 
 ## See Also
 
-- [Database Management](Database.md)
-- [Configuration Reference](Configuration.md)
+- [Database Management](Database)
+- [Configuration Reference](Configuration)
 

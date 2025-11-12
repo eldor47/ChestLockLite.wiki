@@ -152,4 +152,4 @@ While GUI is open:
 - Use Clear All to start over
 - Password appears in real-time display
 
-See also: [Troubleshooting Guide](Troubleshooting.md)
+See also: [Troubleshooting Guide](Troubleshooting)

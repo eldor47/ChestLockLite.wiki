@@ -4,30 +4,29 @@ Welcome to the ChestLockLite documentation wiki. This wiki contains detailed gui
 
 ## Getting Started
 
-- [Installation Guide](Installation.md)
-- [Quick Start Guide](Quick-Start.md)
-- [Configuration Reference](Configuration.md)
+- [Installation Guide](Installation)
+- [Quick Start Guide](Quick-Start)
+- [Configuration Reference](Configuration)
 
 ## Features
 
-- [Basic Locking](Basic-Locking.md)
-- [Password Protection](Password-Protection.md)
-- [Trusted Players](Trusted-Players.md)
-- [GUI Guide](GUI-Guide.md)
+- [Password Protection](Password-Protection)
+- [Trusted Players](Trusted-Players)
+- [GUI Guide](GUI-Guide)
 
 ## Administration
 
-- [Admin Commands](Admin-Commands.md)
-- [Permissions Guide](Permissions.md)
-- [Database Management](Database.md)
+- [Admin Commands](Admin-Commands)
+- [Permissions Guide](Permissions)
+- [Database Management](Database)
 
 ## Advanced Topics
 
-- [Troubleshooting](Troubleshooting.md)
-- [API Documentation](API.md)
-- [Performance Tips](Performance.md)
+- [Troubleshooting](Troubleshooting)
+- [API Documentation](API)
+- [Performance Tips](Performance)
 
 ## See Also
 
-- [Main README](../README.md)
-- [LuckPerms Setup Guide](../LUCKPERMS_GUIDE.md)
+- [Main README](https://github.com/eldor47/ChestLockLite/blob/main/README.md)
+- [LuckPerms Setup Guide](https://github.com/eldor47/ChestLockLite/blob/main/LUCKPERMS_GUIDE.md)
