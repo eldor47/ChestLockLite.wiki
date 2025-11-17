@@ -4,30 +4,37 @@ Get started with ChestLockLite in just a few minutes.
 
 ## Basic Locking
 
-### Lock Your First Chest
+### Lock Your First Container
 
-1. Place a chest in the world
-2. Look at the chest
+1. Place a chest, barrel, hopper, or furnace in the world
+2. Look at the container
 3. Run: `/cl lock`
 
-That's it! The chest is now locked to you.
+That's it! The container is now locked to you.
 
-### Unlock a Chest
+**Supported Containers:**
+- Chests (all types: regular, trapped, copper, etc.)
+- Barrels
+- Hoppers (if enabled in config)
+- Furnaces, Blast Furnaces, Smokers (if enabled in config)
 
-1. Look at your locked chest
+### Unlock a Container
+
+1. Look at your locked container
 2. Run: `/cl unlock`
 
 ## Using the GUI
 
-The GUI is the easiest way to manage your chests:
+The GUI is the easiest way to manage your containers:
 
-1. **Shift + Right-click** any chest (while sneaking and empty-handed)
-2. Click the "Lock Chest" button
+1. **Shift + Right-click** any container (while sneaking and empty-handed)
+2. Click the "Lock" button
 3. Click "Set Password" if you want password protection
+4. Toggle hopper access if needed (for hoppers and containers with hoppers nearby)
 
 **Note:** You must have an empty hand to open the GUI via Shift + Right-click. This prevents accidentally placing items like chests or hoppers.
 
-Alternatively, use `/cl gui` while looking at a chest (works even with items in hand).
+Alternatively, use `/cl gui` while looking at a container (works even with items in hand).
 
 ## Adding Password Protection
 
@@ -47,12 +54,12 @@ Share access with friends without sharing passwords:
 
 | Command | Description |
 |---------|-------------|
-| `/cl lock` | Lock the chest you're looking at |
-| `/cl unlock` | Unlock your chest |
+| `/cl lock` | Lock the container you're looking at |
+| `/cl unlock` | Unlock your container |
 | `/cl password <pass>` | Set or enter a password |
 | `/cl trust <player>` | Trust a player |
 | `/cl gui` | Open the GUI menu |
-| `/cl info` | View chest lock information |
+| `/cl info` | View container lock information |
 
 ## Tips
 
@@ -60,6 +67,8 @@ Share access with friends without sharing passwords:
 - Passwords can contain letters and numbers
 - Trusted players don't need passwords
 - Auto-lock on place can be enabled in config
+- Lock barrels, hoppers, and furnaces just like chests!
+- Use GUI to toggle hopper access per container
 
 ## Next Steps
 

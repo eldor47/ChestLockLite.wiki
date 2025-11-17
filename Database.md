@@ -12,7 +12,7 @@ plugins/ChestLockLite/locks.db
 
 ### chest_locks Table
 
-Stores all chest lock information.
+Stores all container lock information.
 
 | Column | Type | Description |
 |--------|------|-------------|
@@ -23,9 +23,11 @@ Stores all chest lock information.
 | z | INTEGER | Z coordinate |
 | owner_uuid | TEXT | Owner UUID |
 | owner_name | TEXT | Owner name |
-| password_hash | TEXT | Password hash (salt:hash) |
+| password | TEXT | Password hash (salt:hash) |
+| hopper_enabled | INTEGER | Hopper access enabled (1) or disabled (0) - *v1.1.0+* |
 | created_at | TIMESTAMP | Lock creation time |
-| updated_at | TIMESTAMP | Last update time |
+
+**Note:** The `hopper_enabled` column was added in v1.1.0. Existing databases are automatically migrated on upgrade.
 
 ### trusted_players Table
 
@@ -185,6 +187,14 @@ ORDER BY lock_count DESC;
 ### Upgrading Plugin
 
 The database schema is versioned and auto-migrates on plugin startup. Always backup before upgrading.
+
+### v1.1.0 Migration
+
+When upgrading to v1.1.0:
+- The `hopper_enabled` column is automatically added to `chest_locks` table
+- All existing locks default to `hopper_enabled = 1` (enabled)
+- Migration runs automatically on plugin startup
+- Check console for migration confirmation messages
 
 ### Exporting Data
 

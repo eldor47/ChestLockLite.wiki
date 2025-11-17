@@ -35,18 +35,24 @@ locks:
   allow-trusted-players: true
   max-trusted-players-per-chest: 20
   auto-lock-on-place: false
+  allow-hoppers: true
+  allow-furnaces: true
+  admin-notification: true
 ```
 
-- **allow-locking**: Enable/disable chest locking (default: `true`)
+- **allow-locking**: Enable/disable container locking (default: `true`)
 - **allow-passwords**: Enable/disable password protection (default: `true`)
 - **max-password-length**: Maximum password length (default: `32`)
 - **min-password-length**: Minimum password length (default: `4`)
 - **password-cooldown**: Cooldown in seconds between password attempts (default: `3`)
-- **max-chests-per-player**: Maximum chests a player can own (default: `50`)
-- **allow-admin-unlock**: Allow admins to unlock any chest (default: `true`)
+- **max-chests-per-player**: Maximum containers a player can own (default: `50`)
+- **allow-admin-unlock**: Allow admins to unlock any container (default: `true`)
 - **allow-trusted-players**: Enable trusted players system (default: `true`)
-- **max-trusted-players-per-chest**: Maximum trusted players per chest (default: `20`)
-- **auto-lock-on-place**: Automatically lock chests when placed (default: `false`)
+- **max-trusted-players-per-chest**: Maximum trusted players per container (default: `20`)
+- **auto-lock-on-place**: Automatically lock containers when placed (default: `false`)
+- **allow-hoppers**: Enable/disable hopper locking (default: `true`) - *v1.1.0+*
+- **allow-furnaces**: Enable/disable furnace locking (default: `true`) - *v1.1.0+*
+- **admin-notification**: Show notifications to admins when opening locked containers (default: `true`) - *v1.1.0+*
 
 ### Messages
 
@@ -54,13 +60,22 @@ All messages support color codes and placeholders:
 
 ```yaml
 messages:
-  lock-success: "&aChest locked successfully!"
-  unlock-success: "&aChest unlocked successfully!"
+  chest-locked: "&cThis {type} is locked!"
+  lock-success: "&a{type} locked successfully!"
+  unlock-success: "&a{type} unlocked successfully!"
   password-set: "&aPassword set successfully!"
   password-removed: "&aPassword removed successfully!"
   password-cooldown: "&cPlease wait {seconds} seconds before trying another password!"
+  cannot-break-chest: "&cYou cannot break this {type}! It is locked by &e{owner}&c."
   # ... see config.yml for complete list
 ```
+
+**Placeholders:**
+- `{type}` - Automatically replaced with container type (chest, barrel, hopper, furnace, etc.) - *v1.1.0+*
+- `{owner}` - Owner name
+- `{seconds}` - Cooldown seconds
+- `{max}` - Maximum value
+- `{min}` - Minimum value
 
 ### Visual Settings
 

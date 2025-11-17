@@ -31,18 +31,21 @@ Common issues and solutions for ChestLockLite.
 
 ## Locking Issues
 
-### Can't Lock Chest
+### Can't Lock Container
 
 **Symptoms:**
 - `/cl lock` command doesn't work
 - No error message
 
 **Solutions:**
-- Ensure you're looking directly at chest (within 5 blocks)
+- Ensure you're looking directly at container (within 5 blocks)
 - Check `chestlocklite.lock` or `chestlocklite.use` permission
 - Verify locking is enabled in config: `allow-locking: true`
-- Check if you've reached max chest limit: `max-chests-per-player`
-- Try `/cl info` to see if chest is already locked
+- Check if you've reached max container limit: `max-chests-per-player`
+- Try `/cl info` to see if container is already locked
+- For hoppers: Check `allow-hoppers: true` in config
+- For furnaces: Check `allow-furnaces: true` in config
+- Barrels are always lockable (no config needed)
 
 ### Chest Auto-Unlocks
 
@@ -119,10 +122,12 @@ Common issues and solutions for ChestLockLite.
 
 **Solutions:**
 - Ensure you're sneaking (holding Shift)
-- Try `/cl gui` command instead
+- **Make sure your hand is empty** - holding any item prevents GUI from opening via Shift + Right-click
+- Try `/cl gui` command instead (works even with items in hand)
 - Check `chestlocklite.gui` permission
-- Verify you're looking at a chest (within 5 blocks)
-- Check if chest is an ender chest (not supported)
+- Verify you're looking at a supported container (within 5 blocks)
+- Check if container type is enabled in config (hoppers/furnaces)
+- Ender chests are not supported
 
 ### GUI Buttons Missing
 
@@ -141,6 +146,7 @@ Common issues and solutions for ChestLockLite.
 **Symptoms:**
 - Can't enter characters
 - Password not displaying
+- Wrong characters being entered
 
 **Solutions:**
 - Click character buttons to build password
@@ -148,6 +154,7 @@ Common issues and solutions for ChestLockLite.
 - Use "Clear All" to start over
 - Use "Backspace" to remove last character
 - Click "Confirm Password" when done
+- **Fixed in v1.1.0:** All letters and numbers now work correctly (previously A would input 9)
 
 ## Trusted Players Issues
 
@@ -311,6 +318,47 @@ Check these log files:
 ### Debug Mode
 
 Enable debug mode in config (if available) for more detailed logging.
+
+## Container-Specific Issues
+
+### Hopper Extraction Not Working
+
+**Symptoms:**
+- Hoppers can extract from locked containers
+- Hopper toggle doesn't work
+
+**Solutions:**
+- Check if hopper support is enabled: `allow-hoppers: true` in config
+- Verify the container is locked
+- Check the hopper toggle in GUI - it may be disabled for that container
+- Hoppers cannot extract from locked containers when hopper access is disabled
+- Reload config with `/cl reload` if you changed settings
+
+### Container Type Not Lockable
+
+**Symptoms:**
+- Can't lock a specific container type
+- Error message about container type
+
+**Solutions:**
+- Barrels are always lockable (no config needed)
+- Hoppers require `allow-hoppers: true` in config
+- Furnaces require `allow-furnaces: true` in config
+- Check your config.yml settings
+- Reload config with `/cl reload` or restart server
+- Verify you're using a supported container type
+
+### Container-Specific Messages
+
+**Symptoms:**
+- Messages say "chest" for other container types
+- Wrong container type in messages
+
+**Solutions:**
+- **Fixed in v1.1.0:** Messages now show correct container type
+- Update to v1.1.0 or later
+- Messages use `{type}` placeholder in config.yml
+- Container type is automatically detected
 
 ## See Also
 

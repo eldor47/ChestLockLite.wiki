@@ -6,7 +6,7 @@ Complete guide to using the ChestLockLite GUI interface.
 
 ### Method 1: Sneak + Right-Click
 
-1. **Shift + Right-click** any chest (while sneaking and empty-handed)
+1. **Shift + Right-click** any container (while sneaking and empty-handed)
 2. GUI opens automatically
 3. **Important:** You must have an empty hand - holding any item will prevent the GUI from opening (this prevents accidentally placing items like chests or hoppers)
 
@@ -16,7 +16,7 @@ Complete guide to using the ChestLockLite GUI interface.
 /cl gui
 ```
 
-You must be looking at a chest (within 5 blocks).
+You must be looking at a container (within 5 blocks). Works with chests, barrels, hoppers, and furnaces.
 
 ## Main GUI Menu
 
@@ -42,6 +42,16 @@ Changes based on context:
 - **Trusted Player**: Shows "You are Trusted"
 - **Other**: Button hidden
 - Click to open Trusted Players management GUI
+
+### Hopper Toggle Button (v1.1.0+)
+
+- **Owner Only**: Shows "Hoppers: Enabled" or "Hoppers: Disabled"
+- Only visible when:
+  - Container is locked
+  - You are the owner
+  - Hopper support is enabled in server config
+- Click to toggle hopper access for this container
+- When disabled, hoppers cannot extract or insert items
 
 ### Info Button
 
@@ -140,7 +150,8 @@ While GUI is open:
 - **Make sure your hand is empty** - holding any item prevents GUI from opening
 - Try `/cl gui` command instead (works even with items in hand)
 - Check `chestlocklite.gui` permission
-- Verify you're looking at a chest
+- Verify you're looking at a supported container (chest, barrel, hopper, furnace)
+- Check if container type is enabled in config (hoppers/furnaces)
 
 **Buttons not showing?**
 - Check permissions for missing features
